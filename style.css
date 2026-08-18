@@ -1,0 +1,12 @@
+#card{
+    width: 200px;
+    height: 200px;
+    border: 1px dotted rgb(172, 93, 93) ;
+    margin: 20px;
+}
+#btn-card{
+    width: 200px;
+    height: 200px;
+    border: 1px dotted rgb(156, 86, 86) ;
+    margin: 20px;
+}
